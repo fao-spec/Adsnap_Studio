@@ -1,0 +1,13 @@
+﻿# Python + Streamlit ignores
+__pycache__/
+.venv/
+.ENV/
+env/
+venv/
+.streamlit/
+.env
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
