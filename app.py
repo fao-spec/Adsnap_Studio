@@ -21,6 +21,19 @@ from streamlit_drawable_canvas import st_canvas
 import numpy as np
 from services.erase_foreground import erase_foreground
 
+import streamlit as st
+
+# Hide Streamlit style
+hide_st_style = """
+    <style>
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    </style>
+"""
+st.markdown(hide_st_style, unsafe_allow_html=True)
+
+
 # Configure Streamlit page
 st.set_page_config(
     page_title="AdSnap Studio",
